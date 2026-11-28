@@ -1,0 +1,3 @@
+paper/* linguist-documentation
+*.bib linguist-documentation
+*.csv linguist-vendored

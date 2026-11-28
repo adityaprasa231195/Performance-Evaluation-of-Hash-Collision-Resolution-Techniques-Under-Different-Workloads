@@ -1,0 +1,9 @@
+target/
+.venv/
+__pycache__/
+*.pyc
+*.zip
+01_Reference_Papers/
+02_Technical_Documentation/
+03_Research_Notes/
+plots/
